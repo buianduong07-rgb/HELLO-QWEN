@@ -1,0 +1,13 @@
+{
+  "name": "hello-qwen",
+  "version": "1.0.0",
+  "description": "Du an Hello Qwen",
+  "type": "module",
+  "main": "hello.js",
+  "scripts": {
+    "start": "node hello.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
